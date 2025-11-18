@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manajemen Stok - SITTA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="navbar-content">
+        <a href="dashboard.html" class="navbar-brand">📚 SITTA</a>
+        <ul class="navbar-menu">
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="tracking.html">Tracking</a></li>
+          <li><a href="stok.html" class="active">Stok</a></li>
+          <li><button id="theme-toggle" title="Toggle Dark Mode">🌙</button></li>
+          <li><button class="btn btn-danger btn-small logout-btn">Logout</button></li>
+        </ul>
+      </div>
+    </div>
+  </navbar>
+
+  <!-- Main Content -->
+  <main>
+    <div class="container">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+        <div>
+          <h1>Manajemen Stok Bahan Ajar</h1>
+          <p style="color: var(--text-secondary);">Kelola inventori bahan ajar universitas</p>
+        </div>
+        <button id="add-stok-btn" class="btn btn-primary">+ Tambah Bahan Ajar</button>
+      </div>
+
+      <!-- Stok Table -->
+      <div class="card">
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>No</th>
+                <th>Kode</th>
+                <th>Judul Bahan Ajar</th>
+                <th>Stok</th>
+                <th>Harga</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="stok-table">
+              <!-- Data akan dirender oleh JavaScript -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Add Stok Modal -->
+  <div class="modal" id="add-stok-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Tambah Bahan Ajar Baru</h3>
+        <button class="modal-close" type="button">✕</button>
+      </div>
+      <form id="add-stok-form">
+        <div class="form-group">
+          <label for="new-title">Judul Bahan Ajar</label>
+          <input type="text" id="new-title" placeholder="Contoh: Pengantar Ilmu Komunikasi" required>
+        </div>
+        <div class="form-group">
+          <label for="new-code">Kode Bahan Ajar</label>
+          <input type="text" id="new-code" placeholder="Contoh: COMM101" required>
+        </div>
+        <div class="form-group">
+          <label for="new-quantity">Jumlah Stok</label>
+          <input type="number" id="new-quantity" placeholder="Jumlah unit" min="1" required>
+        </div>
+        <div class="form-group">
+          <label for="new-price">Harga (Rp)</label>
+          <input type="number" id="new-price" placeholder="Harga dalam rupiah" min="0" required>
+        </div>
+        <button type="button" id="confirm-add-btn" class="btn btn-primary btn-block">Tambah Bahan Ajar</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/theme.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    checkAuth();
+    renderStokTable();
+  </script>
+</body>
+</html>

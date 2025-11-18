@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - SITTA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body style="display: flex; align-items: center; justify-content: center; min-height: 100vh;">
+  <!-- Theme Toggle -->
+  <button id="theme-toggle" style="position: fixed; top: 1rem; right: 1rem; padding: 0.5rem; font-size: 1.5rem; background: none; border: none; cursor: pointer; z-index: 10;">🌙</button>
+
+  <div class="card" style="width: 100%; max-width: 400px;">
+    <div style="text-align: center; margin-bottom: 2rem;">
+      <h1 style="font-size: 2.5rem; margin-bottom: 0.5rem;">📚</h1>
+      <h2>SITTA Login</h2>
+      <p>Sistem Pemesanan Bahan Ajar Universitas Terbuka</p>
+    </div>
+
+    <form id="login-form">
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Masukkan email Anda" required>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Masukkan password Anda" required>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-block" style="margin-bottom: 1rem;">
+        Login
+      </button>
+    </form>
+
+    <div style="display: flex; gap: 1rem; margin-bottom: 1rem;">
+      <button type="button" class="btn btn-secondary" style="flex: 1;" onclick="openModal('forgot-modal')">
+        Lupa Password
+      </button>
+      <button type="button" class="btn btn-secondary" style="flex: 1;" onclick="openModal('register-modal')">
+        Daftar
+      </button>
+    </div>
+
+    <div style="text-align: center; color: var(--text-secondary); font-size: 0.875rem;">
+      <p>Demo: email@ut.ac.id / password123</p>
+    </div>
+  </div>
+
+  <!-- Forgot Password Modal -->
+  <div class="modal" id="forgot-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Lupa Password</h3>
+        <button class="modal-close" type="button">✕</button>
+      </div>
+      <form onsubmit="event.preventDefault(); alert('Link reset password telah dikirim ke email Anda'); closeModal('forgot-modal');">
+        <div class="form-group">
+          <label for="forgot-email">Email Terdaftar</label>
+          <input type="email" id="forgot-email" placeholder="Masukkan email Anda" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Kirim Link Reset</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Register Modal -->
+  <div class="modal" id="register-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Pendaftaran Akun Baru</h3>
+        <button class="modal-close" type="button">✕</button>
+      </div>
+      <form onsubmit="event.preventDefault(); alert('Pendaftaran berhasil! Silakan login dengan akun Anda'); closeModal('register-modal');">
+        <div class="form-group">
+          <label for="reg-name">Nama Lengkap</label>
+          <input type="text" id="reg-name" placeholder="Masukkan nama lengkap" required>
+        </div>
+        <div class="form-group">
+          <label for="reg-email">Email</label>
+          <input type="email" id="reg-email" placeholder="Masukkan email Anda" required>
+        </div>
+        <div class="form-group">
+          <label for="reg-password">Password</label>
+          <input type="password" id="reg-password" placeholder="Buat password" required>
+        </div>
+        <div class="form-group">
+          <label for="reg-password-confirm">Konfirmasi Password</label>
+          <input type="password" id="reg-password-confirm" placeholder="Konfirmasi password" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Daftar</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/theme.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tracking - SITTA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="navbar-content">
+        <a href="dashboard.html" class="navbar-brand">📚 SITTA</a>
+        <ul class="navbar-menu">
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="tracking.html" class="active">Tracking</a></li>
+          <li><a href="stok.html">Stok</a></li>
+          <li><button id="theme-toggle" title="Toggle Dark Mode">🌙</button></li>
+          <li><button class="btn btn-danger btn-small logout-btn">Logout</button></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <div class="container">
+      <h1>Tracking Pesanan</h1>
+      <p style="color: var(--text-secondary); margin-bottom: 2rem;">Lacak status pengiriman pesanan Anda dengan memasukkan nomor DO</p>
+
+      <div class="card" style="max-width: 600px; margin-bottom: 2rem;">
+        <form id="tracking-form">
+          <div class="form-group">
+            <label for="do-number">Nomor DO (Delivery Order)</label>
+            <input type="text" id="do-number" placeholder="Contoh: DO001" required>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Cari Pesanan</button>
+        </form>
+      </div>
+
+      <!-- Tracking Result -->
+      <div id="tracking-result"></div>
+
+      <!-- Contoh Data -->
+      <div class="card" style="margin-top: 2rem; background-color: var(--bg-tertiary);">
+        <h3>Data Tersedia untuk Testing</h3>
+        <p style="color: var(--text-secondary); margin-bottom: 1rem;">Gunakan nomor DO berikut untuk mencoba fitur tracking:</p>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem;">
+          <div style="padding: 1rem; background-color: var(--bg-secondary); border-radius: 0.5rem; text-align: center; cursor: pointer;" onclick="document.getElementById('do-number').value = 'DO001'; document.getElementById('tracking-form').submit();">
+            <strong>DO001</strong>
+            <p style="font-size: 0.875rem; color: var(--text-secondary);">Dikirim 75%</p>
+          </div>
+          <div style="padding: 1rem; background-color: var(--bg-secondary); border-radius: 0.5rem; text-align: center; cursor: pointer;" onclick="document.getElementById('do-number').value = 'DO002'; document.getElementById('tracking-form').submit();">
+            <strong>DO002</strong>
+            <p style="font-size: 0.875rem; color: var(--text-secondary);">Proses 40%</p>
+          </div>
+          <div style="padding: 1rem; background-color: var(--bg-secondary); border-radius: 0.5rem; text-align: center; cursor: pointer;" onclick="document.getElementById('do-number').value = 'DO003'; document.getElementById('tracking-form').submit();">
+            <strong>DO003</strong>
+            <p style="font-size: 0.875rem; color: var(--text-secondary);">Dikemas 30%</p>
+          </div>
+          <div style="padding: 1rem; background-color: var(--bg-secondary); border-radius: 0.5rem; text-align: center; cursor: pointer;" onclick="document.getElementById('do-number').value = 'DO004'; document.getElementById('tracking-form').submit();">
+            <strong>DO004</strong>
+            <p style="font-size: 0.875rem; color: var(--text-secondary);">Diterima 100%</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/theme.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    checkAuth();
+  </script>
+</body>
+</html>

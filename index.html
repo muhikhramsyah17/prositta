@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SITTA - Sistem Pemesanan Bahan Ajar UT</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <div class="navbar-content">
+          <a href="index.html" class="navbar-brand">📚 SITTA</a>
+          <div class="navbar-menu">
+            <button id="theme-toggle" title="Toggle Dark Mode">🌙</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero-content">
+            <h1>Sistem Informasi Pemesanan Bahan Ajar</h1>
+            <p>
+              Platform terpercaya untuk memudahkan pemesanan dan pengelolaan
+              bahan ajar Universitas Terbuka dengan teknologi terkini
+            </p>
+            <div class="hero-buttons">
+              <a href="login.html" class="btn btn-primary btn-large"
+                >Masuk ke Aplikasi</a
+              >
+              <button
+                class="btn btn-secondary btn-large"
+                onclick="document.getElementById('features').scrollIntoView({behavior: 'smooth'})"
+              >
+                Pelajari Lebih Lanjut
+              </button>
+            </div>
+            <div class="hero-stats">
+              <div class="stat">
+                <span class="stat-number">10K+</span>
+                <span class="stat-label">Pengguna Aktif</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">50K+</span>
+                <span class="stat-label">Pesanan Selesai</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">99%</span>
+                <span class="stat-label">Kepuasan Pengguna</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Section -->
+      <section id="features" class="features">
+        <div class="container">
+          <div class="section-header">
+            <h2>Fitur Unggulan</h2>
+            <p>
+              Solusi lengkap untuk semua kebutuhan pemesanan bahan ajar Anda
+            </p>
+          </div>
+          <div class="grid grid-cols-3">
+            <div class="feature-card">
+              <div class="feature-icon">📖</div>
+              <h3>Katalog Lengkap</h3>
+              <p>
+                Akses ribuan bahan ajar berkualitas dari berbagai bidang studi
+                dengan harga terjangkau
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">📦</div>
+              <h3>Tracking Real-time</h3>
+              <p>
+                Pantau status pengiriman pesanan Anda secara real-time hingga
+                sampai ke tangan
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">📊</div>
+              <h3>Manajemen Stok</h3>
+              <p>
+                Kelola inventori bahan ajar dengan dashboard interaktif dan
+                laporan terperinci
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">💰</div>
+              <h3>Harga Kompetitif</h3>
+              <p>
+                Dapatkan harga terbaik dengan berbagai paket diskon dan promosi
+                menarik
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">🔐</div>
+              <h3>Keamanan Terjamin</h3>
+              <p>
+                Data Anda dilindungi dengan enkripsi tingkat enterprise dan
+                sistem keamanan berlapis
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">⚡</div>
+              <h3>Proses Cepat</h3>
+              <p>
+                Pemesanan yang mudah dan cepat hanya membutuhkan beberapa klik
+                saja
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Benefits Section -->
+      <section class="benefits">
+        <div class="container">
+          <div class="section-header">
+            <h2>Mengapa Memilih SITTA?</h2>
+            <p>Keuntungan yang Anda dapatkan dengan menjadi pengguna SITTA</p>
+          </div>
+          <div class="benefits-grid">
+            <div class="benefit-item">
+              <div class="benefit-number">01</div>
+              <h3>Terpercaya</h3>
+              <p>
+                Dipercaya oleh lebih dari 10.000 mahasiswa Universitas Terbuka
+                untuk memenuhi kebutuhan bahan ajar mereka
+              </p>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-number">02</div>
+              <h3>Hemat Waktu</h3>
+              <p>
+                Tidak perlu menghabiskan waktu untuk mengantri, semua dapat
+                dilakukan dari rumah Anda
+              </p>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-number">03</div>
+              <h3>Dukungan 24/7</h3>
+              <p>
+                Tim customer service kami siap membantu Anda kapan saja dengan
+                respons yang cepat
+              </p>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-number">04</div>
+              <h3>Kualitas Terjamin</h3>
+              <p>
+                Semua bahan ajar telah melalui proses seleksi kualitas yang
+                ketat dari penerbit resmi
+              </p>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-number">05</div>
+              <h3>Pengiriman Gratis</h3>
+              <p>
+                Nikmati pengiriman gratis untuk pembelian di atas jumlah minimum
+                yang ditentukan
+              </p>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-number">06</div>
+              <h3>Mudah Digunakan</h3>
+              <p>
+                Interface yang user-friendly membuat siapa saja dapat
+                menggunakan platform ini dengan mudah
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Process Section -->
+      <section class="process">
+        <div class="container">
+          <div class="section-header">
+            <h2>Cara Menggunakan SITTA</h2>
+            <p>
+              Hanya 4 langkah mudah untuk mendapatkan bahan ajar yang Anda
+              inginkan
+            </p>
+          </div>
+          <div class="process-steps">
+            <div class="process-step">
+              <div class="step-number">1</div>
+              <h3>Daftar & Login</h3>
+              <p>
+                Buat akun Anda dan login ke sistem dengan email dan password
+              </p>
+            </div>
+            <div class="process-arrow">→</div>
+            <div class="process-step">
+              <div class="step-number">2</div>
+              <h3>Pilih Bahan Ajar</h3>
+              <p>Jelajahi katalog dan pilih bahan ajar yang Anda butuhkan</p>
+            </div>
+            <div class="process-arrow">→</div>
+            <div class="process-step">
+              <div class="step-number">3</div>
+              <h3>Pesan & Bayar</h3>
+              <p>Lakukan pemesanan dan pilih metode pembayaran yang tersedia</p>
+            </div>
+            <div class="process-arrow">→</div>
+            <div class="process-step">
+              <div class="step-number">4</div>
+              <h3>Terima Pesanan</h3>
+              <p>Pantau pengiriman dan terima pesanan Anda dengan aman</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats Section -->
+      <section class="stats-section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Pencapaian Kami</h2>
+            <p>Statistik penggunaan platform SITTA hingga saat ini</p>
+          </div>
+          <div class="stats-grid">
+            <div class="stats-card">
+              <div class="stats-value">10,000+</div>
+              <div class="stats-text">Pengguna Terdaftar</div>
+            </div>
+            <div class="stats-card">
+              <div class="stats-value">50,000+</div>
+              <div class="stats-text">Pesanan Sukses</div>
+            </div>
+            <div class="stats-card">
+              <div class="stats-value">500+</div>
+              <div class="stats-text">Jenis Bahan Ajar</div>
+            </div>
+            <div class="stats-card">
+              <div class="stats-value">99%</div>
+              <div class="stats-text">Kepuasan Pelanggan</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonial Section -->
+      <section class="testimonials">
+        <div class="container">
+          <div class="section-header">
+            <h2>Apa Kata Pengguna?</h2>
+            <p>Testimoni dari mahasiswa yang puas menggunakan SITTA</p>
+          </div>
+          <div class="grid grid-cols-3">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+              <p class="testimonial-text">
+                "SITTA sangat memudahkan saya dalam mengorder bahan ajar.
+                Prosesnya cepat dan pengiriman tepat waktu. Sangat
+                merekomendasikan!"
+              </p>
+              <div class="testimonial-author">
+                <div class="author-name">Siti Nurhaliza</div>
+                <div class="author-title">
+                  Mahasiswa UT - Program Informatika
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+              <p class="testimonial-text">
+                "Sebagai praktisi, saya sangat appreciate dengan kemudahan SITTA
+                dalam tracking pesanan. Customer service-nya juga responsif dan
+                helpful."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-name">Budi Santoso</div>
+                <div class="author-title">Mahasiswa UT - Program Manajemen</div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+              <p class="testimonial-text">
+                "Platform yang sangat user-friendly dan aman. Harga juga
+                kompetitif dengan berbagai pilihan bahan ajar yang lengkap dan
+                berkualitas."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-name">Dewi Lestari</div>
+                <div class="author-title">Mahasiswa UT - Program Akuntansi</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section class="cta">
+        <div class="container">
+          <h2>Siap Memulai Perjalanan Anda?</h2>
+          <p>
+            Bergabunglah dengan ribuan pengguna SITTA yang telah merasakan
+            kemudahan dan kenyamanan dalam pemesanan bahan ajar
+          </p>
+          <a href="login.html" class="btn btn-primary btn-large"
+            >Mulai Sekarang</a
+          >
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="container">
+          <div class="footer-content">
+            <div class="footer-section">
+              <h4>SITTA</h4>
+              <p>Sistem Informasi Pemesanan Bahan Ajar Universitas Terbuka</p>
+            </div>
+            <div class="footer-section">
+              <h4>Menu</h4>
+              <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="#features">Fitur</a></li>
+              </ul>
+            </div>
+            <div class="footer-section">
+              <h4>Informasi</h4>
+              <ul>
+                <li><a href="#">Tentang Kami</a></li>
+                <li><a href="#">Kebijakan Privasi</a></li>
+                <li><a href="#">Syarat & Ketentuan</a></li>
+              </ul>
+            </div>
+            <div class="footer-section">
+              <h4>Hubungi Kami</h4>
+              <p>Email: support@sitta.ut.ac.id</p>
+              <p>WhatsApp: +62 812-3456-7890</p>
+              <p>Jam Operasional: 24/7</p>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            <p>&copy; 2025 SITTA - Universitas Terbuka. All rights reserved.</p>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <script src="js/theme.js"></script>
+  </body>
+</html>

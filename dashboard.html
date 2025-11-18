@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - SITTA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="navbar-content">
+        <a href="dashboard.html" class="navbar-brand">📚 SITTA</a>
+        <ul class="navbar-menu">
+          <li><a href="dashboard.html" class="active">Dashboard</a></li>
+          <li><a href="tracking.html">Tracking</a></li>
+          <li><a href="stok.html">Stok</a></li>
+          <li><button id="theme-toggle" title="Toggle Dark Mode">🌙</button></li>
+          <li><button class="btn btn-danger btn-small logout-btn">Logout</button></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <div class="container">
+      <!-- Greeting -->
+      <div id="greeting-section" style="margin-bottom: 2rem;">
+        <h1 id="greeting-text">Selamat Pagi, Budi Santoso!</h1>
+        <p id="current-date" style="color: var(--text-secondary);"></p>
+      </div>
+
+      <!-- Stats Cards -->
+      <div class="grid grid-cols-4" style="margin-bottom: 2rem;">
+        <div class="card">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+            <div>
+              <p style="color: var(--text-secondary); font-size: 0.875rem;">Total Pesanan</p>
+              <h3>12</h3>
+            </div>
+            <span style="font-size: 2rem;">📦</span>
+          </div>
+        </div>
+        <div class="card">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+            <div>
+              <p style="color: var(--text-secondary); font-size: 0.875rem;">Pesanan Aktif</p>
+              <h3>3</h3>
+            </div>
+            <span style="font-size: 2rem;">🚚</span>
+          </div>
+        </div>
+        <div class="card">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+            <div>
+              <p style="color: var(--text-secondary); font-size: 0.875rem;">Total Pengeluaran</p>
+              <h3>Rp 2.5M</h3>
+            </div>
+            <span style="font-size: 2rem;">💰</span>
+          </div>
+        </div>
+        <div class="card">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+            <div>
+              <p style="color: var(--text-secondary); font-size: 0.875rem;">Stok Bahan</p>
+              <h3>240</h3>
+            </div>
+            <span style="font-size: 2rem;">📚</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recent Orders -->
+      <div class="card">
+        <h2>Pesanan Terbaru</h2>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>No. DO</th>
+                <th>Status</th>
+                <th>Jenis Paket</th>
+                <th>Ekspedisi</th>
+                <th>Progress</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>DO001</strong></td>
+                <td><span class="status-badge available">Dikirim</span></td>
+                <td>Modul + Buku Teks</td>
+                <td>JNE</td>
+                <td>
+                  <div style="width: 100px;">
+                    <div class="progress-bar">
+                      <div class="progress-fill" style="width: 75%"></div>
+                    </div>
+                    <span class="progress-text">75%</span>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>DO002</strong></td>
+                <td><span class="status-badge limited">Dalam Proses</span></td>
+                <td>Modul</td>
+                <td>Pos Indonesia</td>
+                <td>
+                  <div style="width: 100px;">
+                    <div class="progress-bar">
+                      <div class="progress-fill" style="width: 40%"></div>
+                    </div>
+                    <span class="progress-text">40%</span>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>DO003</strong></td>
+                <td><span class="status-badge available">Diterima</span></td>
+                <td>Buku Teks</td>
+                <td>Tiki</td>
+                <td>
+                  <div style="width: 100px;">
+                    <div class="progress-bar">
+                      <div class="progress-fill" style="width: 100%"></div>
+                    </div>
+                    <span class="progress-text">100%</span>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/theme.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Check auth
+    checkAuth();
+
+    // Set greeting
+    document.addEventListener('DOMContentLoaded', function() {
+      const user = getCurrentUser();
+      if (user) {
+        const greeting = getGreeting();
+        document.getElementById('greeting-text').textContent = `Selamat ${greeting.text}, ${user.name}!`;
+      }
+      
+      document.getElementById('current-date').textContent = formatDate(new Date());
+    });
+  </script>
+</body>
+</html>
